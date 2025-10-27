@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Quem sou eu</title>
+
+    <!-- Fonte e CSS -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+
+        body {
+            font-family: 'Anton', sans-serif;
+            background-color: #f5f5f5;
+            color:#e9e934;
+            margin: 40px;
+            text-align: center;
+        }
+
+        /* Cabeçalho */
+        header {
+            background-color: #e9e934;
+            color: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 0 10px #e9e934;
+        }
+
+        /* Tabela */
+        table {
+            width: 80%;
+            margin: 30px auto;
+            border-collapse: collapse;
+            border: 4px solid #e9e934;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 0 15px rgba(0, 100, 55, 0.5);
+        }
+
+        th, td {
+            border: 2px solid #e9e934;
+            padding: 12px;
+            font-size: 18px;
+            background-color: #ffffff;
+        }
+
+        th {
+            background-color: #e9e934;
+            color: white;
+        }
+
+        /* Efeito de brilho de 3 segundos */
+        @keyframes brilho {
+            0% { text-shadow: 0 0 5px #e9e934, 0 0 10px #e9e934; color: #e9e934; }
+            50% { text-shadow: 0 0 20px #e9e934, 0 0 40px #e9e934; color: #e9e934; }
+            100% { text-shadow: none; color: #004d1a; }
+        }
+
+        h1:hover, h2:hover, p:hover, td:hover, th:hover, a:hover {
+            animation: brilho 3s ease-in-out;
+        }
+
+        /* Imagem */
+        .foto {
+            border: 5px solid #e9e934;
+            border-radius: 20px;
+            margin: 20px auto;
+            display: block;
+            box-shadow: 0 0 20px rgba(0, 100, 55, 0.6);
+        }
+
+        /* Formulário */
+        form {
+            background-color: #e8f5e9;
+            padding: 20px;
+            width: 60%;
+            margin: 0 auto;
+            border-radius: 15px;
+            border: 3px solid #e9e934;
+        }
+
+        input, textarea {
+            width: 80%;
+            padding: 10px;
+            border: 2px solid #e9e934;
+            border-radius: 8px;
+            font-family: 'Anton', sans-serif;
+        }
+
+        input[type="submit"] {
+            background-color: #A020f0;
+            color: white;
+            cursor: pointer;
+            border: none;
+            font-size: 18px;
+            transition: background-color 0.3s;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #e9e934;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1> Henrique inovações </h1>
+        <p>Uma página simples para me apresentar ao mundo!</p>
+    </header>
+
+    <h1>Informações de Produtos</h1>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Produto</th>
+                <th>Preço</th>
+                <th>Quantidade</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Tomadas inteligentes </td>
+                <td>R$ 45,00</td>
+                <td>1</td>
+            </tr>
+            <tr>
+                <td>Sensor de presença </td>
+                <td>R$ 35,00</td>
+                <td>5</td>
+            </tr>
+            <tr>
+                <td>Cameras inteligentes</td>
+                <td>R$ 369,90</td>
+                <td>2</td>
+            </tr>
+            <tr>
+                <td> Alexa e campanhias inteligentes )</td>
+                <td>R$ 650,90</td>
+                <td>1</td>
+            </tr>
+            <tr>
+                <td>Dispositivos eletronicos </td>
+                <td>R$ 45,00 e 250,00</td>
+                <td>1</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <img src="" alt="Loja de dispsoistivos iot " width="300" class="foto">
+
+    <hr>
+
+    <h2>Contato</h2>
+    <form action="#" method="post">
+        <label for="nome">Nome:</label><br>
+        <input type="text" id="nome" name="nome"><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email"><br><br>
+
+        <label for="mensagem">Mensagem:</label><br>
+        <textarea id="mensagem" name="mensagem" rows="4" cols="40"></textarea><br><br>
+
+        <input type="submit" value="Enviar">
+    </form>
+
+    <hr>
+
+    <p>
+        <a href="https://pages.tuya.com/expo/TuyaSmart_IoTSolutionsProvider?_source=b3fb9ad9d1e46e18ccbf5336398c8904&gad_source=1&gad_campaignid=22523888299&gbraid=0AAAAApZkbgjUX1ww0XPTBl0tUGvlexBe-&gclid=Cj0KCQjwsPzHBhDCARIsALlWNG2mRjLHVKnPMzUJDGyaSZUKGvDDb70y1zVJ1hrAJk6aMYQATbZpFqUaAof4EALw_wcB">Saiba mais sobre os Produtos de iot </a>
+    </p>
+</body>
+</html>
